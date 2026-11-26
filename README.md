@@ -1,4 +1,5 @@
 # Taller07
+## Renato Villavicencio y Anthony Ruiz
 ## Parte 1
 
 ### Taller 7 (Laboratorio): Construcción de programas usando estructuras de control repetitivas (while)
